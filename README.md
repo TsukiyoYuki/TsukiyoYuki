@@ -1,3 +1,6 @@
+# HUGE WARNING!! (there are some suicidal things mentioned in this git, and images of some characters dead so if you get triggered please i mean please get ff my git.)
+
+
 <br><br><br><br>
 
 <p align="center">

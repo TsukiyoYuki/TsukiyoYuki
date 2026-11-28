@@ -1,4 +1,4 @@
-![Screenshot 2026-10-03 at 15 48 33](https://github.com/user-attachments/assets/8a44f6de-111d-453f-b6d9-f8cf2130be5b)<img width="1680" height="1050" alt="Screenshot 2026-10-03 at 15 48 33" src="https://github.com/user-attachments/assets/bb49cc64-d80d-4f8d-bdc5-586f1607a8a7" /># HUGE WARNING!! (there are some suicidal things mentioned in this git, and images of some characters dead so if you get triggered please i mean please get ff my git.)
+# HUGE WARNING!! (there are some suicidal things mentioned in this git, and images of some characters dead so if you get triggered please i mean please get ff my git.)
 
 https://tsukiyoyuki.atabook.org/
 

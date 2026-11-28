@@ -1,4 +1,4 @@
-# HUGE WARNING!! (there are some suicidal things mentioned in this git, and images of some characters dead so if you get triggered please i mean please get ff my git.)
+![Screenshot 2026-10-03 at 15 48 33](https://github.com/user-attachments/assets/8a44f6de-111d-453f-b6d9-f8cf2130be5b)<img width="1680" height="1050" alt="Screenshot 2026-10-03 at 15 48 33" src="https://github.com/user-attachments/assets/bb49cc64-d80d-4f8d-bdc5-586f1607a8a7" /># HUGE WARNING!! (there are some suicidal things mentioned in this git, and images of some characters dead so if you get triggered please i mean please get ff my git.)
 
 https://tsukiyoyuki.atabook.org/
 
@@ -9,80 +9,16 @@ https://tsukiyoyuki.atabook.org/
 </p>
 
 <p align="center">
-  <span style="color: #0008ff; font-size: 24px; font-weight: bold;">I AM THE SUA OF PONY TOWN.</span>
+  <span style="color: #0008ff; font-size: 24px; font-weight: bold;">I AM THE SAYORI OF PONY TOWN.</span>
 </p>
 
 <br>
 
 <p align="center">
-  <span style="color: #0008ff; font-size: 20px; font-weight: bold;">👇 All some animes/games i enjoy a lot!!</span>
-</p>
+  <span style="color: #0008ff; font-size: 20px; font-weight: bold;"> That picture is me!!
 
-<p align="center">
-  <img width="600" alt="Screenshot 2026-09-26 at 19 03 01" src="https://github.com/user-attachments/assets/fdb7953c-52a5-4eca-ab47-d11166c3d9a8" />
-</p>
-<br><br>
+![Screenshot 2026-10-03 at 15 48 33](https://github.com/user-attachments/assets/984b3923-04f9-4b85-8bf8-f3ba0d50cbdd)
 
-<p align="center">
-  <img width="600" alt="pi?" src="https://github.com/user-attachments/assets/d433fcf3-0039-40ce-870c-d8a51537b76b" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="400" height="400" alt="I AM ANGRY" src="https://github.com/user-attachments/assets/30beacc3-3788-4319-a467-f90920b79b73" /> 
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="shinobu kocho 3" src="https://github.com/user-attachments/assets/1db71bf3-0cf9-4c39-870b-86c5d82bc005" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="born to die forced to work" src="https://github.com/user-attachments/assets/3cad64fa-0172-48bf-9570-57599debfeb8" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="mizisua" src="https://github.com/user-attachments/assets/1bd5c19d-bfff-40ae-80a3-34f235598ae1" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="suaa" src="https://github.com/user-attachments/assets/606a2bc7-a0c5-45c7-85ef-79c6e0439bbb" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="idk" src="https://github.com/user-attachments/assets/66595165-77fc-4a50-bc23-70f391c26248" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="oeoeoeo" src="https://github.com/user-attachments/assets/fb91de05-e5b6-4e68-b494-97e80f8f8770" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="looooey" src="https://github.com/user-attachments/assets/e0676e31-ebe2-489b-bd0f-8162bef468cc" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="saaayyyoorrii" src="https://github.com/user-attachments/assets/4498bdc9-3ddf-4b83-9321-cf9ecdb53cd6" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="456" height="386" alt="hxppy thxughts" src="https://github.com/user-attachments/assets/76c3f9b2-abdd-461c-94cf-28c1555766cc" />
-</p>
-<br><br>
-
-<p align="center">
-  <img width="600" alt="Screenshot 2026-10-03 at 15 48 33" src="https://github.com/user-attachments/assets/f88cecbe-1d3e-46a0-8aa6-f8ade65a6ca7" />
-</p>
-
-<br><br>
 
 <p align="center">
   <span style="color: #0008ff; font-size: 16px;">
